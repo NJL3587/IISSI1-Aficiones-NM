@@ -39,17 +39,17 @@ BEGIN
         ('Montar a caballo');
 
     ALTER TABLE users_hobbies AUTO_INCREMENT = 1;
-    INSERT INTO users_hobbies (user_id, hobby_id) VALUES
-        (1,3), (1,4),
-        (2,3), (2,1), (2,2),
-        (4,4), (4,2), (4,1),
-        (5,3),
-        (6,2),
-        (8,3), (8,4), (8,1), (8,2),
-        (9,3), (9,1), (9,2),
-        (10,4),
-        (11,5),
-        (8,5);
+    INSERT INTO users_hobbies (user_id, hobby_id, hobby_level, weekly_hours) VALUES
+        	(1,3, 'EXPERTO', 10), (1,4,'INTERMEDIO',5),
+        	(2,3,'INTERMEDIO',6),    (2,1,'PRINCIPIANTE',3), (2,2,'EXPERTO',8),
+		   (4,4,'PRINCIPIANTE',2),  (4,2,'INTERMEDIO',4),   (4,1,'EXPERTO',6),
+		   (5,3,'PRINCIPIANTE',1),
+		   (6,2,'INTERMEDIO',7),
+		   (8,3,'EXPERTO',8),       (8,4,'EXPERTO',6),      (8,1,'INTERMEDIO',5),
+		   (8,2,'PRINCIPIANTE',4),  (8,5,'PRINCIPIANTE',3),
+		   (9,3,'INTERMEDIO',10),   (9,1,'PRINCIPIANTE',2), (9,2,'INTERMEDIO',6),
+		   (10,4,'PRINCIPIANTE',3),
+		   (11,5,'EXPERTO',20);
 END //
 DELIMITER ;
 

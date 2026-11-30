@@ -73,7 +73,7 @@ BEGIN
 
     CALL p_populate();
 
-    INSERT INTO users_hobbies (user_id, hobby_id) VALUES (1, 3);
+    INSERT INTO users_hobbies (user_id, hobby_id, hobby_level, weekly_hours) VALUES (1, 3, 'PRINCIPIANTE', 2);
 
     CALL p_log_test('RN03', 'ERROR: Se permitió repetir afición para el mismo usuario', 'FAIL');
 END //
